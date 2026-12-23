@@ -1,0 +1,61 @@
+[graph] N=25  M=8  eps=0.001  build=0.00s  pair-evals=320
+[graph] undirected edges kept=160 (density 53.3333% of 300 pairs)  nnz(directed)=320  dropped(0<w<eps)=0
+[graph] CSR = 0.00 MB   vs   dense N^2*8B = 0.01 MB (0.00 GB)   ratio 1.2x
+[bound] K=M(M-1)/2=28  uniform K*eps = 0.028   top-0 dropped sum = 0   cutoff inactive (s_max=2745991.7 m, tail/pair=0, K*tail=0)
+[exact] N=25 M=8 obj=2.04423543 nodes=9049 0.01s proved=1
+[dense_sa ] lambda_x0.02   lambda=0.115     final-feasible=  0%  feas-time=  1.7%  best-feasible-visited=2.04423543  0.03s
+[sparse_sa] lambda_x0.02   lambda=0.115     final-feasible=  0%  feas-time=  1.7%  best-feasible-visited=2.04423543  0.03s
+[dense_sa ] lambda_x0.10   lambda=0.5748    final-feasible=  0%  feas-time= 14.3%  best-feasible-visited=2.04423543  0.03s
+[sparse_sa] lambda_x0.10   lambda=0.5748    final-feasible=  0%  feas-time= 14.3%  best-feasible-visited=2.04423543  0.03s
+[dense_sa ] lambda_x0.50   lambda=2.874     final-feasible=100%  feas-time= 96.7%  best-feasible-visited=2.1137988  0.02s
+[sparse_sa] lambda_x0.50   lambda=2.874     final-feasible=100%  feas-time= 96.7%  best-feasible-visited=2.1137988  0.03s
+[dense_sa ] lambda_x1.00   lambda=5.748     final-feasible=100%  feas-time= 97.9%  best-feasible-visited=2.27146914  0.02s
+[sparse_sa] lambda_x1.00   lambda=5.748     final-feasible=100%  feas-time= 97.9%  best-feasible-visited=2.27146914  0.03s
+[dense_sa ] lambda_x4.00   lambda=22.99     final-feasible=100%  feas-time= 98.5%  best-feasible-visited=2.21722687  0.02s
+[sparse_sa] lambda_x4.00   lambda=22.99     final-feasible=100%  feas-time= 98.5%  best-feasible-visited=2.21722687  0.02s
+[csr_pt] R=16 threads=1 lookup=bsearch T=[0.0231,0.135] best=2.04423543 feasible=100%  total=0.29s (init 0.00 calib 0.00 tune 0.00 search 0.29 final 0.00)
+         2.73e+07 attempts/s  local-acc=2.36%  exch-acc=89.20%  round-trips=63  drift=2.61e-13  exact-model F=2.04423543 (rescore 0.00s)
+         per-edge exchange acc: 0.96 0.95 0.95 0.93 0.92 0.91 0.92 0.89 0.83 0.89 0.85 0.85 0.83 0.85 0.84
+[trunc] F_stored=2.04423543  F_exact=2.04423543  actual error=0  (a-priori top-K bound 0 + tail 0)
+[layout] wrote results/layout_5x5.csv (8 turbines)
+
+[graph] N=81  M=18  eps=0.001  build=0.00s  pair-evals=2128
+[graph] undirected edges kept=1064 (density 32.8395% of 3240 pairs)  nnz(directed)=2128  dropped(0<w<eps)=0
+[graph] CSR = 0.03 MB   vs   dense N^2*8B = 0.05 MB (0.00 GB)   ratio 2.0x
+[bound] K=M(M-1)/2=153  uniform K*eps = 0.153   top-0 dropped sum = 0   cutoff inactive (s_max=2745991.7 m, tail/pair=0, K*tail=0)
+[dense_sa ] lambda_x0.02   lambda=0.157     final-feasible=  0%  feas-time=  4.5%  best-feasible-visited=3.10570374  0.09s
+[sparse_sa] lambda_x0.02   lambda=0.157     final-feasible=  0%  feas-time=  4.5%  best-feasible-visited=3.10570374  0.09s
+[dense_sa ] lambda_x0.10   lambda=0.7849    final-feasible= 20%  feas-time= 42.4%  best-feasible-visited=3.02680984  0.09s
+[sparse_sa] lambda_x0.10   lambda=0.7849    final-feasible= 20%  feas-time= 42.4%  best-feasible-visited=3.02680984  0.10s
+[dense_sa ] lambda_x0.50   lambda=3.925     final-feasible=100%  feas-time= 96.5%  best-feasible-visited=5.90248812  0.07s
+[sparse_sa] lambda_x0.50   lambda=3.925     final-feasible=100%  feas-time= 96.5%  best-feasible-visited=5.90248812  0.07s
+[dense_sa ] lambda_x1.00   lambda=7.849     final-feasible=100%  feas-time= 97.3%  best-feasible-visited=6.14259584  0.07s
+[sparse_sa] lambda_x1.00   lambda=7.849     final-feasible=100%  feas-time= 97.3%  best-feasible-visited=6.14259584  0.07s
+[dense_sa ] lambda_x4.00   lambda=31.4      final-feasible=100%  feas-time= 98.0%  best-feasible-visited=6.70601603  0.07s
+[sparse_sa] lambda_x4.00   lambda=31.4      final-feasible=100%  feas-time= 98.0%  best-feasible-visited=6.70601603  0.07s
+[csr_pt] R=16 threads=1 lookup=bsearch T=[0.0182,0.115] best=3.02680984 feasible=100%  total=1.09s (init 0.00 calib 0.00 tune 0.00 search 1.09 final 0.00)
+         2.38e+07 attempts/s  local-acc=0.66%  exch-acc=84.10%  round-trips=20  drift=1.48e-13  exact-model F=3.02680984 (rescore 0.00s)
+         per-edge exchange acc: 0.93 0.92 0.91 0.93 0.92 0.92 0.91 0.90 0.88 0.85 0.80 0.77 0.73 0.69 0.57
+[trunc] F_stored=3.02680984  F_exact=3.02680984  actual error=0  (a-priori top-K bound 0 + tail 0)
+[layout] wrote results/layout_9x9.csv (18 turbines)
+
+[graph] N=256  M=40  eps=0.001  build=0.00s  pair-evals=14560
+[graph] undirected edges kept=7280 (density 22.3039% of 32640 pairs)  nnz(directed)=14560  dropped(0<w<eps)=0
+[graph] CSR = 0.18 MB   vs   dense N^2*8B = 0.52 MB (0.00 GB)   ratio 3.0x
+[bound] K=M(M-1)/2=780  uniform K*eps = 0.78   top-0 dropped sum = 0   cutoff inactive (s_max=2745991.7 m, tail/pair=0, K*tail=0)
+[dense_sa ] lambda_x0.02   lambda=0.1889    final-feasible=  0%  feas-time=  6.7%  best-feasible-visited=5.54447234  0.32s
+[sparse_sa] lambda_x0.02   lambda=0.1889    final-feasible=  0%  feas-time=  6.7%  best-feasible-visited=5.54447234  0.28s
+[dense_sa ] lambda_x0.10   lambda=0.9446    final-feasible=100%  feas-time= 90.2%  best-feasible-visited=6.08244773  0.29s
+[sparse_sa] lambda_x0.10   lambda=0.9446    final-feasible=100%  feas-time= 90.2%  best-feasible-visited=6.08244773  0.27s
+[dense_sa ] lambda_x0.50   lambda=4.723     final-feasible=100%  feas-time= 96.6%  best-feasible-visited=14.121739  0.22s
+[sparse_sa] lambda_x0.50   lambda=4.723     final-feasible=100%  feas-time= 96.6%  best-feasible-visited=14.121739  0.23s
+[dense_sa ] lambda_x1.00   lambda=9.446     final-feasible=100%  feas-time= 97.0%  best-feasible-visited=15.0197843  0.24s
+[sparse_sa] lambda_x1.00   lambda=9.446     final-feasible=100%  feas-time= 97.0%  best-feasible-visited=15.0197843  0.24s
+[dense_sa ] lambda_x4.00   lambda=37.79     final-feasible=100%  feas-time= 97.5%  best-feasible-visited=15.9972774  0.24s
+[sparse_sa] lambda_x4.00   lambda=37.79     final-feasible=100%  feas-time= 97.5%  best-feasible-visited=15.9972774  0.29s
+[csr_pt] R=16 threads=1 lookup=bsearch T=[0.0185,0.116] best=5.12051733 feasible=100%  total=4.01s (init 0.00 calib 0.00 tune 0.00 search 4.01 final 0.00)
+         2.04e+07 attempts/s  local-acc=1.07%  exch-acc=64.53%  round-trips=3  drift=2.12e-13  exact-model F=5.12051733 (rescore 0.00s)
+         per-edge exchange acc: 0.74 0.77 0.73 0.76 0.70 0.68 0.70 0.66 0.69 0.58 0.56 0.56 0.52 0.57 0.45
+[trunc] F_stored=5.12051733  F_exact=5.12051733  actual error=0  (a-priori top-K bound 0 + tail 0)
+[layout] wrote results/layout_16x16.csv (40 turbines)
+

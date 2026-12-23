@@ -1,0 +1,5 @@
+# pinned for reproducible plots / reference-data generation
+numpy==2.1.3
+scipy==1.14.1
+mpmath==1.3.0
+matplotlib==3.9.2

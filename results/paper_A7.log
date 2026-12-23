@@ -1,0 +1,9 @@
+[paper] paperA_7x7  N=49 M=16 side=3940 m pitch=562.86 m  free power/turbine 353.8230  edges=1176 (100.0% of pairs)  published=4662
+[exact B&B] best power 4662.0626  nodes=9774913  32.5s  PROVED OPTIMAL
+
+[paper] paperA_7x7 power (higher = better) over 30 seeds, published Gurobi value 4662
+csr_pt                 n=30  best   4662.063  mean   4662.063  median   4662.063  sd    0.000  worst   4662.063 | reached published: 30/30  exceeded: 0
+sparse_sa:lambda_x0.05 n=30  best   4646.686  mean   4630.186  median   4628.510  sd    8.059  worst   4612.830 | reached published: 0/30  exceeded: 0
+sparse_sa:lambda_x0.2  n=30  best   4662.063  mean   4662.063  median   4662.063  sd    0.000  worst   4662.063 | reached published: 30/30  exceeded: 0
+sparse_sa:lambda_x1    n=30  best   4587.583  mean   4554.310  median   4551.181  sd   15.558  worst   4530.147 | reached published: 0/30  exceeded: 0
+[paper] best power found by anything: 4662.0626   (published 4662, diff +0.0626)

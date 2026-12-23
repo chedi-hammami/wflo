@@ -1,0 +1,41 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  build-test:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {name: gcc-release,   cc: gcc,   cxx: g++,     sanitize: ""}
+          - {name: gcc-asan-ubsan, cc: gcc,  cxx: g++,     sanitize: "address,undefined"}
+          - {name: gcc-tsan,      cc: gcc,   cxx: g++,     sanitize: "thread"}
+          - {name: clang-release, cc: clang, cxx: clang++, sanitize: ""}
+          - {name: clang-asan-ubsan, cc: clang, cxx: clang++, sanitize: "address,undefined"}
+    runs-on: ubuntu-24.04
+    name: ${{ matrix.name }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: configure
+        run: cmake -S . -B build -DWFLO_WERROR=ON -DWFLO_SANITIZE="${{ matrix.sanitize }}"
+        env: {CC: "${{ matrix.cc }}", CXX: "${{ matrix.cxx }}"}
+      - name: build
+        run: cmake --build build -j
+      - name: test
+        run: ctest --test-dir build --output-on-failure
+  reference-regenerates:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: quadrature reference matches the committed file
+        run: |
+          python3 scripts/make_reference_jensen.py > /tmp/ref.csv
+          python3 - <<'PY'
+          import csv
+          a=list(csv.reader(open('tests/reference_jensen.csv'))); b=list(csv.reader(open('/tmp/ref.csv')))
+          assert len(a)==len(b)
+          for ra,rb in zip(a[1:],b[1:]):
+              assert all(abs(float(x)-float(y))<=1e-12*(1+abs(float(y))) for x,y in zip(ra,rb)), (ra,rb)
+          PY

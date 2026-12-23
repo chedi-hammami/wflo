@@ -1,0 +1,2 @@
+[paper] paperA_4x4  N=16 M=16 side=3940 m pitch=985.00 m  free power/turbine 353.8230  edges=120 (100.0% of pairs)  published=4100
+[paper] only ONE feasible layout (all 16 sites). power = 4099.6635   published = 4100   -> MATCH (|diff| < 0.5)

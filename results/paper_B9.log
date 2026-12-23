@@ -1,0 +1,10 @@
+[paper] paperB_9x9  N=81 M=49 side=7872 m pitch=874.67 m  free power/turbine 353.8230  edges=3240 (100.0% of pairs)  published=11423
+[exact B&B] best power 11470.4367  nodes=30429184  50.0s  time limit (not proved)
+
+[paper] paperB_9x9 power (higher = better) over 20 seeds, published Gurobi value 11423
+csr_pt                 n=20  best  11470.437  mean  11470.437  median  11470.437  sd    0.000  worst  11470.437 | reached published: 20/20  exceeded: 20
+sparse_sa:lambda_x0.01 n=4   best  10260.152  mean  10149.534  median  10160.634  sd  106.342  worst  10016.718 | reached published: 0/4  exceeded: 0
+sparse_sa:lambda_x0.05 n=20  best  11164.149  mean  11087.122  median  11080.786  sd   45.613  worst  11014.278 | reached published: 0/20  exceeded: 0
+sparse_sa:lambda_x0.2  n=20  best  11392.709  mean  11369.196  median  11369.358  sd   12.539  worst  11344.705 | reached published: 0/20  exceeded: 0
+sparse_sa:lambda_x1    n=20  best  11274.135  mean  11223.011  median  11220.579  sd   24.393  worst  11192.046 | reached published: 0/20  exceeded: 0
+[paper] best power found by anything: 11470.4367   (published 11423, diff +47.4367)

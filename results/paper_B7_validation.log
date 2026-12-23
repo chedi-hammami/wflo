@@ -1,0 +1,2 @@
+[paper] paperB_7x7  N=49 M=49 side=7872 m pitch=1124.57 m  free power/turbine 353.8230  edges=1176 (100.0% of pairs)  published=10250
+[paper] only ONE feasible layout (all 49 sites). power = 10250.3647   published = 10250   -> MATCH (|diff| < 0.5)

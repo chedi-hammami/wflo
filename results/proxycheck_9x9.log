@@ -1,0 +1,19 @@
+[proxycheck] N=81 M=18  power curve 3.0/12.0/25.0 m/s, Ct constant
+
+[A] Spearman rank correlation between surrogate objective and nonlinear power LOSS (1 - efficiency), 100 layouts
+                                   vs linear-sup.    vs RSS-sup.
+speed-loss surrogate, all layouts          0.9932         0.9910
+cubic power surrogate, all layouts         0.9991         0.9881
+speed-loss, best quartile (by F)           0.9439         0.8864
+cubic power, same layouts                  0.9848         0.8841
+    nonlinear power loss over the ensemble: min 0.0564  max 0.1496 (linear), min 0.0542  max 0.1386 (RSS)
+
+[B] nonlinear efficiency of layouts optimised for each surrogate (sparse SA, 0.5s each, 10 seeds; higher = better)
+  optimised for speed : linear eff 0.94485 (sd 0.00011, best 0.94492)   RSS eff 0.94641 (sd 0.00007, best 0.94645)
+  optimised for power : linear eff 0.94483 (sd 0.00012, best 0.94492)   RSS eff 0.94639 (sd 0.00007, best 0.94645)
+  mean eff(power-opt) - mean eff(speed-opt):  RSS -0.00001 (Welch p 0.655, 95% CI [-0.00007, +0.00004])   linear -0.00002 (p 0.655)
+  random layouts: RSS eff 0.82993 (sd 0.02059)
+[C] nonlinear SA (RSS) seed 0: eff 0.94645  (21.7s, 5000000 steps)
+[C] nonlinear SA (RSS) seed 1: eff 0.94645  (19.5s, 5000000 steps)
+[C] nonlinear SA (RSS) seed 2: eff 0.94645  (20.5s, 5000000 steps)
+[C] nonlinear-SA best RSS eff 0.94645, mean 0.94645   vs surrogate-optimised best: speed 0.94645, power 0.94645

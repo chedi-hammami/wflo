@@ -1,0 +1,21 @@
+[graph] N=256  M=40  eps=0.001  build=0.00s  pair-evals=14560
+[graph] undirected edges kept=7280 (density 22.3039% of 32640 pairs)  nnz(directed)=14560  dropped(0<w<eps)=0
+[graph] CSR = 0.18 MB   vs   dense N^2*8B = 0.52 MB (0.00 GB)   ratio 3.0x
+[bound] K=M(M-1)/2=780  uniform K*eps = 0.78   top-0 dropped sum = 0   cutoff inactive (s_max=2745991.7 m, tail/pair=0, K*tail=0)
+
+[tune] instance tune_14x14 (M=31), 5 seeds each
+[tune] PT rounds=400    mean obj 3.54150 (sd 0.0945)  mean time 0.87s
+[tune] PT rounds=1600   mean obj 3.49269 (sd 0.1107)  mean time 0.90s
+[tune] PT rounds=4000   mean obj 3.48879 (sd 0.0909)  mean time 0.90s
+[tune] SA lambda=0.020*lam_ref  mean obj 3.5826  infeasible runs 0/5
+[tune] SA lambda=0.050*lam_ref  mean obj 3.5404  infeasible runs 0/5
+[tune] SA lambda=0.100*lam_ref  mean obj 3.9082  infeasible runs 0/5
+[tune] SA lambda=0.200*lam_ref  mean obj 5.3223  infeasible runs 0/5
+[tune] -> chosen: PT rounds=4000, SA lambda=0.050*lam_ref (matched time on tuning instance 0.90s)
+
+[multiseed] ms_16x16  N=256 M=40  30 evaluation seeds (objective on the stored graph; lower is better)
+solver                         n       best       mean     median        sd      worst    mean_s
+csr_pt rounds=4000            30    5.12052    5.30438    5.32115   0.07572    5.39238     1.212
+sparse_sa lam=0.05            30    4.92929    5.25549    5.29898   0.13003    5.41969     1.169
+[multiseed] SA time / PT time = 0.965 (per-seed matched);  SA infeasible runs: 0
+[multiseed] mean(SA) - mean(PT) = -0.04890   Welch p = 0.075   bootstrap 95% CI [-0.10176, +0.00286]   SA better in 17/30 seed pairs (0 ties)

@@ -1,0 +1,9 @@
+[graph] N=50176  M=2500  eps=0.005  build=4.30s  pair-evals=190815972
+[graph] undirected edges kept=8894692 (density 0.7066% of 1258790400 pairs)  nnz(directed)=17789384  dropped(0<w<eps)=85675758
+[graph] CSR = 213.87 MB   vs   dense N^2*8B = 20141.05 MB (20.14 GB)   ratio 94.2x
+[bound] K=M(M-1)/2=3123750  uniform K*eps = 15618.8   top-3123750 dropped sum = 13157.3   cutoff ACTIVE (s_max=76444.0 m, tail/pair=0.00125, K*tail=3904.69)
+[csr_pt] R=16 threads=1 lookup=bsearch T=[0.0119,0.077] best=159.519773 feasible=100%  total=95.80s (init 0.08 calib 0.01 tune 0.00 search 95.61 final 0.10)
+         2.52e+06 attempts/s  local-acc=4.76%  exch-acc=0.20%  round-trips=0  drift=4.34e-11  exact-model F=414.73472 (rescore 0.09s)
+         per-edge exchange acc: 0.00 0.01 0.01 0.01 0.00 0.00 0.00 0.00 0.00 0.00 0.01 0.00 0.00 0.00 0.01
+[stress] peak RSS 368.9 MB  (CSR 213.9 + lookup 0.0 + replicas 13.0 MB; dense QUBO would be 20141 MB)
+[stress] random layout F=780.475 -> PT best F=159.52 | exact-model F=414.735 (actual truncation error 255, a-priori top-K 1.32e+04 + tail 3.9e+03)
